@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="House of Eternal Light International — worship, prayer and spiritual growth in Hohoe, Ghana.">
+  <title>House of Eternal Light International</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="topnav"><a class="brand" href="/">HOUSE OF ETERNAL LIGHT</a><div><a href="#programme">Programmes</a><a href="#about">About</a><a href="#contact">Contact</a><a class="admin-link" href="/admin/login">Admin</a></div></nav>
+  <div class="hero-content"><p class="eyebrow">PURITY • PEACE • HONESTY • HARDWORK</p><h1>Welcome to<br><span>House of Eternal Light International</span></h1><p>A place of prayer, worship, healing and spiritual growth.</p><a class="button" href="#programme">View weekly programmes</a></div>
+</header>
+<main>
+<section class="intro" id="about"><p class="eyebrow">OUR CHURCH</p><h2>Growing in faith. Walking in light.</h2><p>Led by Founder <strong>Prophet Regal Patrick S. Atuasah</strong>, House of Eternal Light International welcomes you to worship, seek God and grow in faith together.</p><p><strong>Location:</strong> Paloma, Hohoe, Ghana</p></section>
+<section class="programme" id="programme"><p class="eyebrow">JOIN US IN WORSHIP</p><h2>Weekly church programmes</h2><div class="schedule">
+<article><span>TUESDAY</span><h3>Time with the Prophet</h3><p>8:00 AM – 10:00 AM</p></article>
+<article><span>THURSDAY</span><h3>Deliverance and Healing Service</h3><p>9:00 AM – 12:00 PM</p></article>
+<article><span>FRIDAY</span><h3>Radical Prayer</h3><p>7:00 PM – 8:30 PM</p></article>
+<article><span>SATURDAY</span><h3>Spiritual Cleansing and Care</h3><p>Time to be confirmed</p></article>
+<article><span>SUNDAY</span><h3>Sunday Service</h3><p>7:00 AM – 9:30 AM</p></article>
+</div></section>
+<section class="announcements"><p class="eyebrow">WHAT'S HAPPENING</p><h2>Church announcements</h2><div id="announcements"><p>Check back for the latest church announcements.</p></div></section>
+<section class="media"><p class="eyebrow">WATCH & LISTEN</p><h2>Sermons and messages</h2><p>Church sermons, recorded messages and livestream links will be shared here when provided by the church administrator.</p></section>
+<section class="contact" id="contact"><p class="eyebrow">COME WORSHIP WITH US</p><h2>We look forward to welcoming you.</h2><p>Paloma, Hohoe, Ghana</p><p>House of Eternal Light International</p></section>
+</main>
+<footer><p>© <span id="year"></span> House of Eternal Light International</p><p>Purity, Peace, Honesty and Hardwork</p></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();fetch('/api/announcements').then(r=>r.json()).then(items=>{const el=document.getElementById('announcements');if(items.length){el.innerHTML='';items.forEach(x=>{const a=document.createElement('article');a.className='notice';const h=document.createElement('h3');h.textContent=x.title;const p=document.createElement('p');p.textContent=x.body;a.append(h,p);el.append(a);});}}).catch(()=>{});</script>
+</body></html>
